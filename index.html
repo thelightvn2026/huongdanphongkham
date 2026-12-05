@@ -65,6 +65,7 @@ button{font-family:inherit}
 h1{font-size:24px;line-height:1.3;margin:0 0 6px;font-weight:700;color:#14213d}
 .lead{color:var(--ink2);font-size:15px;margin:0 0 16px;max-width:760px}
 .card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin-bottom:14px}
+.sub-h{font-size:16px;font-weight:600;color:#14213d;margin:22px 0 10px}
 .card h3{margin:0 0 8px;font-size:16px;font-weight:600;color:#14213d}
 .path{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:6px 10px;font-size:13px;margin:0 0 16px}
 .path b{font-weight:600;color:var(--brand)}
@@ -99,6 +100,52 @@ kbd{font-family:inherit;font-size:12px;border:1px solid #cbd5e1;border-bottom-wi
 .shot{border:1px solid #d6dbe4;border-radius:6px;background:#fff;margin:12px 0 6px;overflow:hidden;padding:0}
 .shot img{display:block;width:100%;height:auto;cursor:zoom-in}
 .shot figcaption{font-size:12.5px;color:var(--muted);padding:7px 12px;border-top:1px solid #eef1f5;background:#fafbfc}
+/* hình minh họa vẽ bằng HTML cho các màn hình mới (chưa có ảnh chụp) */
+.mk{background:#f3f6fb;padding:14px;font-size:12.5px;line-height:1.4;color:#1f2a37;overflow-x:auto}
+.mk *{box-sizing:border-box}
+.mk .card{background:#fff;border:1px solid #dce5ee;border-radius:8px;padding:10px 12px}
+.mk .ttl{font-weight:600;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.mk .lnk{color:#2f63ed;font-weight:500;font-size:12px}
+.mk .mut{color:#6b7f99}
+.mk .row{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #eef1f5}
+.mk .row .m{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk .tag{font-size:11px;font-weight:600;border-radius:10px;padding:1px 8px;white-space:nowrap}
+.mk .t-blue{background:#e8effd;color:#2f63ed}.mk .t-gray{background:#eef1f5;color:#4b5563}.mk .t-green{background:#e6f4ea;color:#2e7d46}.mk .t-yel{background:#fff4e0;color:#b45309}
+.mk .b{display:inline-flex;align-items:center;gap:4px;border-radius:6px;padding:4px 10px;font-size:12px;font-weight:600;white-space:nowrap;border:1px solid #2f63ed;color:#2f63ed;background:#fff}
+.mk .b.fill{background:#2f63ed;color:#fff}.mk .b.green{background:#1dab4b;border-color:#1dab4b;color:#fff}.mk .b.red{background:#e53935;border-color:#e53935;color:#fff;padding:4px 8px}.mk .b.txt{border-color:transparent}
+.mk .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.mk .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin-top:10px}
+.mk .kpis.k3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mk .kpi{background:#fff;border:1px solid #dce5ee;border-radius:8px;padding:8px 10px}
+.mk .kpi .l{color:#6b7f99;font-size:11.5px}.mk .kpi .v{font-size:18px;white-space:nowrap;font-weight:700;margin:2px 0}.mk .kpi .n{color:#6b7f99;font-size:11px}
+.mk .head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.mk .hi{font-size:17px;font-weight:700}
+.mk .pill{background:#e8effd;color:#2f63ed;border-radius:12px;padding:3px 10px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.mk .alert{margin-top:10px;background:#fffbeb;border:1px solid #f3dc8f;color:#7a4b00;border-radius:8px;padding:7px 10px}
+.mk .qa{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.mk .qa span{background:#fff;border:1px solid #dce5ee;border-radius:8px;padding:6px 10px;font-weight:500}
+.mk .bars{display:flex;align-items:flex-end;gap:8px;height:70px;padding-top:6px}
+.mk .bars i{flex:1;background:#2f63ed;border-radius:3px 3px 0 0;opacity:.85}
+.mk .dg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:10px;margin-top:10px}
+.mk .av{width:40px;height:40px;border-radius:50%;background:#e8effd;color:#2f63ed;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.mk .allergy{color:#c62828;font-weight:600}
+.mk .big{display:inline-flex;align-items:center;gap:6px;margin-top:10px;background:#2f63ed;color:#fff;border-radius:8px;padding:9px 18px;font-weight:600;font-size:13px}
+.mk table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #dce5ee;font-size:12px;min-width:560px}
+.mk th{background:#e8f1fb;text-align:left;font-weight:600;padding:6px 8px;white-space:nowrap}
+.mk td{padding:6px 8px;border-top:1px solid #eef1f5;white-space:nowrap}
+.mk td.fz,.mk th.fz{position:sticky;right:0;background:#fff;box-shadow:-2px 0 4px rgba(0,0,0,.06)}
+.mk th.fz{background:#e8f1fb}
+.mk .login{max-width:330px;margin:0 auto;background:#fff;border-radius:10px;padding:16px;border:1px solid #dce5ee}
+.mk .fld{margin-top:9px}.mk .fld label{display:block;font-weight:600;font-size:12px;color:#344559;margin-bottom:4px}
+.mk .inp{border:1px solid #cfd8e3;border-radius:8px;height:34px;display:flex;align-items:center;padding:0 10px;color:#9aa6b6}
+.mk .dlg{background:#fff;border:1px solid #cfd8e3;border-radius:8px;box-shadow:0 8px 24px rgba(15,23,42,.12);min-width:520px}
+.mk .dlg-h{padding:10px 14px;font-weight:700;font-size:14px;border-bottom:1px solid #eef1f5;display:flex;justify-content:space-between}
+.mk .dlg-b{padding:10px 14px}
+.mk .dlg-f{padding:8px 14px;border-top:1px solid #eef1f5;display:flex;justify-content:flex-end;gap:8px}
+.mk .info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 16px;background:#f7f9fc;border:1px solid #e3e8f0;border-radius:8px;padding:8px 10px}
+.mk .ed{border:1px solid #cfd8e3;border-radius:6px;height:46px;margin-top:4px;background:repeating-linear-gradient(#fff 0 13px,#f1f4f8 13px 14px)}
+.mk .up{border:1.5px dashed #c9d4ea;border-radius:8px;text-align:center;padding:14px 8px;color:#6b7f99}
+@media (max-width:640px){.mk .g2,.mk .dg{grid-template-columns:1fr}}
 .nc{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#e53935;color:#fff;font-size:11.5px;font-weight:700;vertical-align:1px;flex-shrink:0}
 .lb{position:fixed;inset:0;background:rgba(15,23,42,.82);z-index:50;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .lb.show{display:flex}
@@ -205,6 +252,90 @@ const N = (n) => `<span class="nc">${n}</span>`;
 const PATH = (...p) => `<div class="path"><span>Menu:</span>${p.map((x,i)=>(i?'<span class="sep">›</span>':'')+'<b>'+x+'</b>').join('')}</div>`;
 const WARN = (h) => `<div class="note warn">${h}</div>`;
 const INFO = (h) => `<div class="note info">${h}</div>`;
+const MOCK = (html, cap) => `<figure class="shot"><div class="mk">${html}</div><figcaption>${cap} (hình minh họa, dữ liệu mẫu)</figcaption></figure>`;
+
+/* Hình minh họa các màn hình giao diện mới */
+const MK_LOGIN = `<div class="login">
+  <div style="text-align:center"><div style="font-size:17px;font-weight:600">Đăng nhập</div><div class="mut" style="font-size:11.5px;margin-top:2px">Nhập thông tin tài khoản được phòng khám cấp</div></div>
+  <div class="fld"><label>Mã cơ sở KCB</label><div class="inp">🏥&nbsp; Nhập mã cơ sở KCB</div></div>
+  <div class="fld"><label>Tài khoản</label><div class="inp">👤&nbsp; Nhập tài khoản</div></div>
+  <div class="fld"><label>Mật khẩu</label><div class="inp" style="justify-content:space-between"><span>🔒&nbsp; Nhập mật khẩu</span><span>👁</span></div></div>
+  <div style="display:flex;justify-content:space-between;margin-top:10px;font-size:12px;color:#1dab4b;font-weight:500"><span>Hỗ trợ từ xa</span><span>Quên mật khẩu?</span></div>
+  <div class="b green" style="width:100%;justify-content:center;margin-top:10px;padding:8px">Đăng nhập</div>
+  <div class="mut" style="text-align:center;margin-top:10px;font-size:11.5px">📞 Hotline: 0818003233</div>
+</div>`;
+
+const MK_HOME_ADMIN = `<div class="head"><div><div class="hi">Chào buổi sáng, Quản trị</div><div class="mut">Thứ hai, 07/12/2026 · Quản trị</div></div><span class="pill">Hạn dùng đến 31/12/2027</span></div>
+<div class="alert">⚠ Chưa kết nối hệ thống đơn thuốc quốc gia. Đơn thuốc sẽ không được liên thông.</div>
+<div class="qa"><span>+ Đăng ký khám</span><span>Khám bệnh</span><span>Cận lâm sàng</span><span>Lịch hẹn</span><span>Thu ngân</span></div>
+<div class="kpis">
+ <div class="kpi"><div class="l">Chờ khám</div><div class="v">8</div><div class="n">2 đang khám</div></div>
+ <div class="kpi"><div class="l">Đã khám hôm nay</div><div class="v">15</div><div class="n" style="color:#2e7d46">+3 so với hôm qua</div></div>
+ <div class="kpi"><div class="l">Doanh thu hôm nay</div><div class="v">4.250.000đ</div><div class="n">600.000đ chưa thu</div></div>
+ <div class="kpi"><div class="l">CLS chờ kết quả</div><div class="v" style="color:#c0621a">3</div><div class="n">Chờ nhập kết quả</div></div>
+ <div class="kpi"><div class="l">Lịch hẹn hôm nay</div><div class="v">6</div><div class="n">2 chưa đến</div></div>
+ <div class="kpi"><div class="l">Đơn thuốc đã kê</div><div class="v">12</div><div class="n">10 đã liên thông</div></div>
+</div>
+<div class="g2">
+ <div class="card"><div class="ttl">Hàng chờ khám <span class="lnk">Xem tất cả</span></div>
+  <div class="row"><b class="mut">1</b><span class="m">Nguyễn Văn A <span class="mut">· Nam, 45t</span></span><span class="tag t-blue">Đang khám</span></div>
+  <div class="row"><b class="mut">2</b><span class="m">Trần Thị B <span class="mut">· Nữ, 32t</span></span><span class="tag t-gray">Chờ khám</span></div></div>
+ <div class="card"><div class="ttl">Lịch hẹn hôm nay <span class="lnk">Lịch hẹn</span></div>
+  <div class="row"><span class="mut">08:30</span><span class="m">Lê Văn C</span><span class="tag t-green">Đã đến</span></div>
+  <div class="row"><span class="mut">10:00</span><span class="m">Phạm Thị D</span><span class="tag t-yel">Chưa đến</span></div></div>
+ <div class="card"><div class="ttl">Cận lâm sàng chờ kết quả <span class="lnk">Cận lâm sàng</span></div>
+  <div class="row"><span class="m">Siêu âm ổ bụng <span class="mut">· Nguyễn Văn A</span></span><span class="mut">09:12</span><span class="b">Nhập KQ</span></div>
+  <div class="row"><span class="m">Tổng phân tích máu <span class="mut">· Trần Thị B</span></span><span class="mut">09:40</span><span class="b">Nhập KQ</span></div></div>
+ <div class="card"><div class="ttl">Lượt khám 7 ngày <span class="mut" style="font-weight:400">Tổng 96</span></div>
+  <div class="bars"><i style="height:55%"></i><i style="height:70%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:60%"></i><i style="height:30%"></i><i style="height:75%"></i></div></div>
+</div>`;
+
+const MK_HOME_DOCTOR = `<div class="head"><div><div class="hi">Chào buổi sáng, BS. Minh</div><div class="mut">Thứ hai, 07/12/2026</div></div><span class="pill">Hạn dùng đến 31/12/2027</span></div>
+<div class="dg">
+ <div>
+  <div class="card" style="padding:14px">
+   <div class="mut" style="font-weight:600">Bệnh nhân tiếp theo · Số 3</div>
+   <div style="display:flex;gap:10px;align-items:center;margin-top:8px"><div class="av">VA</div><div><div style="font-weight:700;font-size:15px">Nguyễn Văn A</div><div class="mut">Nam · 45 tuổi · Phòng khám nội · Đăng ký 08:15</div></div></div>
+   <div style="margin-top:8px"><span class="mut">Lý do khám:</span> Đau thượng vị 3 ngày</div>
+   <div><span class="mut">Tiền sử:</span> Viêm dạ dày</div>
+   <div class="allergy">⚠ Dị ứng: Penicillin</div>
+   <div class="big">▶ Bắt đầu khám</div>
+  </div>
+  <div class="kpis k3"><div class="kpi"><div class="l">Đang chờ khám</div><div class="v">5</div></div><div class="kpi"><div class="l">Đang khám</div><div class="v">1</div></div><div class="kpi"><div class="l">CLS chờ kết quả</div><div class="v" style="color:#c0621a">2</div></div></div>
+ </div>
+ <div class="card"><div class="ttl">Hàng chờ (6) <span class="lnk">Khám bệnh</span></div>
+  <div class="row"><b class="mut">4</b><span class="m">Trần Thị B</span><span class="mut">08:30</span></div>
+  <div class="row"><b class="mut">5</b><span class="m">Lê Văn C</span><span class="mut">08:42</span></div>
+  <div class="ttl" style="margin-top:10px">Có kết quả, chờ kết luận</div>
+  <div class="row"><span class="m">Phạm Thị D <span class="mut">· 2/2 kết quả</span></span><span class="lnk">Mở lại</span></div>
+ </div>
+</div>`;
+
+const MK_CHIDINH = `<table><thead><tr><th></th><th>STT</th><th>Dịch vụ</th><th>Loại</th><th>Đơn giá</th><th>Xem kết quả</th><th class="fz">Thao tác</th></tr></thead><tbody>
+<tr><td></td><td>1</td><td>Khám nội tổng quát</td><td>Khám</td><td>150.000</td><td></td><td class="fz"></td></tr>
+<tr><td><span class="b red">🗑</span></td><td>2</td><td>Siêu âm ổ bụng</td><td>CĐHA</td><td>200.000</td><td></td><td class="fz"><span class="b">+ Nhập KQ</span></td></tr>
+<tr><td></td><td>3</td><td>Tổng phân tích máu</td><td>Xét nghiệm</td><td>120.000</td><td style="color:#2f63ed;font-weight:600">Xem kết quả</td><td class="fz"><span class="b">✎ Sửa KQ</span></td></tr>
+</tbody></table>
+<div class="card" style="margin-top:10px"><div class="ttl" style="margin:0"><span>🖼 Kết quả: Tổng phân tích máu</span><span class="b fill">🖨 In kết quả</span></div></div>`;
+
+const MK_POPUP = `<div class="dlg">
+ <div class="dlg-h"><span>Nhập kết quả cận lâm sàng</span><span class="mut">▢ ✕</span></div>
+ <div class="dlg-b">
+  <div class="info">
+   <div><span class="mut">Bệnh nhân:</span> <b>Nguyễn Văn A</b> • Nam • 45 tuổi</div><div><span class="mut">Mã BN:</span> KH000123 <span class="tag t-yel">Chờ kết quả</span></div>
+   <div><span class="mut">Dịch vụ:</span> <b style="color:#2f63ed">Siêu âm ổ bụng</b></div><div><span class="mut">Mã chỉ định:</span> SA001</div>
+   <div><span class="mut">Bác sĩ chỉ định:</span> BS. Minh</div><div><span class="mut">Ngày chỉ định:</span> 07/12/2026</div>
+  </div>
+  <div class="g2">
+   <div class="card"><div class="ttl">Nội dung kết quả</div>
+    <div>Mô tả kết quả<span style="color:#e53935">*</span></div><div class="ed"></div>
+    <div style="margin-top:6px">Kết luận<span style="color:#e53935">*</span></div><div class="ed" style="height:30px"></div>
+    <div style="margin-top:6px">Ghi chú</div><div class="ed" style="height:22px;background:#fff"></div></div>
+   <div class="card"><div class="ttl">Hình ảnh kết quả</div><div class="up">🖼<br><b>Chọn hình ảnh</b><br>PNG, JPG, JPEG · Tối đa 10 MB/ảnh<br><span class="b" style="margin-top:6px">Chọn ảnh</span></div></div>
+  </div>
+ </div>
+ <div class="dlg-f"><span class="b txt">✕ Đóng</span><span class="b">🖨 In kết quả</span><span class="b fill">💾 Lưu kết quả</span></div>
+</div>`;
 
 const ICON = {
   'bat-dau':'<path d="M5 12l5 5L20 7"/>',
@@ -218,14 +349,46 @@ const ICON = {
 const ic = (k, c='#2f63ed', s=20) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
 
 const SECTIONS = [
- {id:'bat-dau', name:'Bắt đầu', desc:'Một lượt khám đi qua những bước nào', articles:[
+ {id:'bat-dau', name:'Bắt đầu', desc:'Đăng nhập, trang chủ, các bước của một lượt khám', articles:[
+  {id:'dang-nhap', title:'Đăng nhập', sub:'Mã cơ sở KCB, tài khoản, mật khẩu', body:`
+   <p class="lead">Mỗi nhân viên đăng nhập bằng tài khoản riêng do quản trị phòng khám cấp ở Danh mục › Nhân sự.</p>
+   <ol class="steps">
+    <li><b class="h">Nhập Mã cơ sở KCB</b><p>Mã của phòng khám, giống nhau cho mọi nhân viên trong cùng phòng khám.</p></li>
+    <li><b class="h">Nhập Tài khoản và Mật khẩu</b><p>Bấm biểu tượng con mắt ở cuối ô Mật khẩu để xem lại mật khẩu vừa gõ.</p></li>
+    <li><b class="h">Bấm Đăng nhập</b><p>Hoặc nhấn phím Enter ở bất kỳ ô nào. Đăng nhập xong phần mềm mở <a href="#/bat-dau/trang-chu">Trang chủ</a>.</p>${MOCK(MK_LOGIN,'Màn hình đăng nhập')}</li>
+   </ol>
+   ${INFO('Quên mật khẩu: bấm <b>Quên mật khẩu?</b> để xem hướng dẫn, hoặc gọi hotline/Zalo <a href="tel:0818003233">08.1800.3233</a> và đọc mã cơ sở KCB để được cấp lại. Cần hỗ trợ trên máy: bấm <b>Hỗ trợ từ xa</b> để tải phần mềm điều khiển từ xa.')}`},
+  {id:'trang-chu', title:'Trang chủ phần mềm', sub:'Số liệu trong ngày, theo vai trò', body:`
+   <p class="lead">Trang chủ hiện công việc trong ngày. Tài khoản <b>quản trị</b> xem số liệu tổng hợp của cả phòng khám; các tài khoản khác (bác sĩ, kỹ thuật viên…) xem hàng chờ của mình.</p>
+   <h3 class="sub-h">Trang chủ của quản trị</h3>
+   <ol class="steps">
+    <li><b class="h">Lối tắt</b><p>Hàng nút ngay dưới lời chào mở nhanh các màn hay dùng như Đăng ký khám, Khám bệnh, Cận lâm sàng, Lịch hẹn, Thu ngân.</p></li>
+    <li><b class="h">6 ô số liệu hôm nay</b><ul>
+      <li><b>Chờ khám</b>: số bệnh nhân đang chờ, kèm số đang khám.</li>
+      <li><b>Đã khám hôm nay</b>: so với hôm qua.</li>
+      <li><b>Doanh thu hôm nay</b>: số đã thu, kèm số chưa thu.</li>
+      <li><b>CLS chờ kết quả</b>: số chỉ định cận lâm sàng chưa có kết quả, hiện màu cam khi còn việc.</li>
+      <li><b>Lịch hẹn hôm nay</b>: kèm số người chưa đến.</li>
+      <li><b>Đơn thuốc đã kê</b>: kèm số đơn đã liên thông đơn thuốc quốc gia.</li></ul></li>
+    <li><b class="h">Bốn khung danh sách</b><p><b>Hàng chờ khám</b>, <b>Lịch hẹn hôm nay</b>, <b>Cận lâm sàng chờ kết quả</b> và biểu đồ <b>Lượt khám 7 ngày</b>. Bấm liên kết ở góc phải mỗi khung để mở màn hình đầy đủ.</p>
+     <p>Ở khung Cận lâm sàng chờ kết quả, bấm <span class="btnlike out">Nhập KQ</span> để nhập kết quả ngay trên trang chủ (xem <a href="#/bac-si/nhap-kq-tai-cho">Nhập kết quả ngay tại tab Chỉ định</a>, popup giống nhau).</p>${MOCK(MK_HOME_ADMIN,'Trang chủ của tài khoản quản trị')}</li>
+   </ol>
+   <h3 class="sub-h">Trang chủ của bác sĩ</h3>
+   <ol class="steps">
+    <li><b class="h">Bệnh nhân tiếp theo</b><p>Khung lớn hiện bệnh nhân kế tiếp trong hàng chờ: số thứ tự, tên, tuổi, giới, phòng khám, giờ đăng ký, lý do khám, tiền sử. <b>Dị ứng hiện màu đỏ</b>.</p></li>
+    <li><b class="h">Bấm Bắt đầu khám</b><p>Phần mềm mở màn Khám bệnh và chọn sẵn bệnh nhân này. Nếu đang khám dở một bệnh nhân, nút đổi thành <b>Tiếp tục khám</b>.</p>${MOCK(MK_HOME_DOCTOR,'Trang chủ của tài khoản bác sĩ')}</li>
+    <li><b class="h">Theo dõi hàng chờ</b><p>Ba ô số: Đang chờ khám, Đang khám, CLS chờ kết quả. Khung bên phải liệt kê những người chờ tiếp theo; bấm vào tên để mở lượt khám.</p></li>
+    <li><b class="h">Có kết quả, chờ kết luận</b><p>Bệnh nhân đã có đủ kết quả cận lâm sàng hiện ở đây (ví dụ 2/2 kết quả). Bấm <b>Mở lại</b> để đọc kết quả, chẩn đoán và kê đơn.</p></li>
+   </ol>
+   ${WARN('Trang chủ báo <b>"Chưa kết nối hệ thống đơn thuốc quốc gia"</b>: tài khoản liên thông của bác sĩ chưa được cấu hình hoặc chưa đăng nhập được, đơn thuốc sẽ không gửi lên hệ thống quốc gia. Quản trị kiểm tra ở <a href="#/thiet-lap/nhan-su">Danh mục › Nhân sự</a>, mục Tài khoản liên thông quốc gia.')}
+   ${INFO('Số liệu trên trang chủ là của ngày hôm nay. Khung nào báo "Không tải được dữ liệu" thì bấm F5 để tải lại trang.')}`},
   {id:'mot-luot-kham', title:'Một lượt khám từ A đến Z', sub:'Ai làm gì, theo thứ tự', body:`
    <p class="lead">Một lượt khám đi qua 7 bước, mỗi bước do một vai trò phụ trách. Bấm tên bước để xem hướng dẫn chi tiết.</p>
    <table class="t"><thead><tr><th>#</th><th>Bước</th><th>Người làm</th><th>Menu</th></tr></thead><tbody>
     <tr><td>1</td><td><a href="#/le-tan/lich-hen">Đặt lịch hẹn</a></td><td>Lễ tân</td><td>Lịch hẹn</td></tr>
     <tr><td>2</td><td><a href="#/le-tan/dang-ky-kham">Tiếp đón, nhập sinh hiệu</a></td><td>Lễ tân</td><td>Tiếp đón › Đăng ký khám</td></tr>
     <tr><td>3</td><td><a href="#/bac-si/mo-luot-kham">Khám, chỉ định</a></td><td>Bác sĩ</td><td>Khám bệnh › Khám bệnh</td></tr>
-    <tr><td>4</td><td><a href="#/cls/nhap-ket-qua">Nhập kết quả cận lâm sàng</a></td><td>Kỹ thuật viên, BS CLS</td><td>Khám bệnh › Cận lâm sàng</td></tr>
+    <tr><td>4</td><td><a href="#/cls/nhap-ket-qua">Nhập kết quả cận lâm sàng</a></td><td>Kỹ thuật viên, BS CLS (hoặc bác sĩ khám nhập ngay)</td><td>Khám bệnh › Cận lâm sàng, hoặc tab Chỉ định › Nhập KQ</td></tr>
     <tr><td>5</td><td><a href="#/bac-si/ke-don">Chẩn đoán, kê đơn, hoàn thành khám</a></td><td>Bác sĩ</td><td>Khám bệnh › Khám bệnh</td></tr>
     <tr><td>6</td><td><a href="#/thu-ngan/thu-tien">Thu tiền, in phiếu</a></td><td>Thu ngân</td><td>Thu ngân › Phát sinh dịch vụ</td></tr>
     <tr><td>7</td><td><a href="#/bac-si/benh-an">Bệnh án điện tử</a></td><td>Bác sĩ</td><td>Bệnh nhân › Lịch sử khám › Bệnh án điện tử</td></tr>
@@ -472,6 +635,7 @@ const SECTIONS = [
     <li><b class="h">Chọn bệnh nhân</b><p>Bấm vào tên bệnh nhân. Màn hình bên phải mở lượt khám với 5 tab: <b>Thông tin chung</b>, <b>Chỉ định</b>, <b>Chẩn đoán</b>, <b>Đơn thuốc</b>, <b>Thanh toán</b>.</p></li>
     <li><b class="h">Kiểm tra dị ứng và tiền sử</b><p>Dị ứng của bệnh nhân hiện nổi bật ngay khi mở lượt khám. Đọc trước khi chỉ định và kê đơn.</p></li>
    </ol>
+   ${INFO('Cách nhanh hơn: ở <a href="#/bat-dau/trang-chu">Trang chủ</a>, bấm <span class="btnlike">Bắt đầu khám</span> ở khung Bệnh nhân tiếp theo. Màn Khám bệnh mở ra và chọn sẵn bệnh nhân đó.')}
    ${INFO('Bác sĩ cũng có thể tự đăng ký khám cho bệnh nhân bằng nút <span class="btnlike">+ Đăng ký khám</span> ở cuối danh sách chờ.')}`},
   {id:'thong-tin-chung', title:'Thông tin chung: hỏi bệnh, khám lâm sàng', sub:'Tab Thông tin chung', body:`
    ${PATH('Khám bệnh','Khám bệnh','tab Thông tin chung')}
@@ -488,9 +652,26 @@ const SECTIONS = [
    <ol class="steps">
     <li><b class="h">Chọn dịch vụ</b><p>Tìm và chọn dịch vụ theo tên. Đơn giá tự điền theo bảng giá.</p></li>
     <li><b class="h">Lưu chỉ định</b><p>Mỗi dòng hiện tình trạng: chờ thực hiện, đang thực hiện hoặc đã có kết quả.</p>${IMG('kham_chidinh','Tab Chỉ định')}</li>
-    <li><b class="h">Xem kết quả</b><p>Khi kỹ thuật viên nhập xong, nút <span class="btnlike out">Xem kết quả</span> hiện ở cuối dòng và thẻ Kết quả ở danh sách chờ tăng lên.</p></li>
+    <li><b class="h">Các nút trên mỗi dòng</b><ul>
+      <li>Nút thùng rác đỏ <span class="btnlike red">🗑</span> ở <b>đầu dòng</b>: xóa chỉ định. Chỉ hiện khi dịch vụ chưa có kết quả.</li>
+      <li>Cột <b>Thao tác</b> luôn nằm sát mép phải bảng, không bị trôi khi cuộn ngang: <span class="btnlike out">+ Nhập KQ</span> khi chưa có kết quả, <span class="btnlike out">✎ Sửa KQ</span> khi đã có. Bấm để mở popup nhập kết quả ngay tại đây, xem <a href="#/bac-si/nhap-kq-tai-cho">Nhập kết quả ngay tại tab Chỉ định</a>.</li>
+      <li>Dòng dịch vụ khám (dòng đầu) không có nút.</li></ul>${MOCK(MK_CHIDINH,'Tab Chỉ định: nút xóa ở đầu dòng, Nhập KQ / Sửa KQ ở cột Thao tác, In kết quả ở khung Kết quả bên dưới')}</li>
+    <li><b class="h">Xem và in kết quả</b><p>Khi đã có kết quả, bấm <b>Xem kết quả</b> trên dòng. Kết quả hiện ở khung <b>Kết quả: tên dịch vụ</b> bên dưới bảng; nút <span class="btnlike">In kết quả</span> nằm ở góc phải tiêu đề khung này. Thẻ Kết quả ở danh sách chờ cũng tăng lên.</p></li>
    </ol>
    ${WARN('Chỉ định đã có kết quả hoặc đã thanh toán thì không xóa được.')}`},
+  {id:'nhap-kq-tai-cho', title:'Nhập kết quả ngay tại tab Chỉ định', sub:'Popup nhập kết quả, không phải chuyển màn', body:`
+   ${PATH('Khám bệnh','Khám bệnh','tab Chỉ định','Nhập KQ')}
+   <p class="lead">Phòng khám nhỏ, bác sĩ tự làm siêu âm hoặc xét nghiệm nhanh có thể nhập kết quả ngay trong lượt khám, không cần mở màn Cận lâm sàng.</p>
+   <ol class="steps">
+    <li><b class="h">Lưu chỉ định trước</b><p>Dịch vụ vừa thêm phải được lưu rồi mới nhập kết quả. Bấm Nhập KQ khi chưa lưu, phần mềm báo <i>"Dịch vụ chưa được lưu. Bấm Lưu trước khi nhập kết quả"</i>.</p></li>
+    <li><b class="h">Bấm Nhập KQ (hoặc Sửa KQ)</b><p>Popup <b>Nhập kết quả cận lâm sàng</b> mở ra. Phần đầu hiện bệnh nhân, mã BN, dịch vụ, mã chỉ định, bác sĩ chỉ định, ngày chỉ định, ghi chú chỉ định và thẻ <span class="badge b-yellow">Chờ kết quả</span> hoặc <span class="badge b-green">Đã có kết quả</span>.</p>${MOCK(MK_POPUP,'Popup Nhập kết quả cận lâm sàng')}</li>
+    <li><b class="h">Nhập nội dung kết quả</b><p>Giống màn Cận lâm sàng: <b>Mô tả kết quả</b> (đã điền sẵn mẫu của dịch vụ) và <b>Kết luận</b> là bắt buộc; Ghi chú không bắt buộc.</p></li>
+    <li><b class="h">Đính kèm ảnh (nếu có)</b><p>Ở khung <b>Hình ảnh kết quả</b>, bấm Chọn ảnh. Nhận PNG, JPG, JPEG, tối đa 10 MB mỗi ảnh; bấm dấu × đỏ để bỏ ảnh chọn nhầm.</p></li>
+    <li><b class="h">Bấm Lưu kết quả</b><p>Dòng chỉ định chuyển sang <b>Sửa KQ</b>, thẻ Kết quả ở danh sách chờ tăng lên. Những gì bác sĩ đang nhập dở ở các tab khác <b>không bị mất</b>, vì phiếu khám không tải lại.</p></li>
+    <li><b class="h">In kết quả (tùy chọn)</b><p>Khi dịch vụ đã có kết quả, popup có thêm nút <span class="btnlike out">In kết quả</span> ở cuối.</p></li>
+   </ol>
+   ${INFO('Bấm biểu tượng phóng to ở góc popup để nhập trên toàn màn hình. Kết quả nhập ở đây và ở màn <a href="#/cls/nhap-ket-qua">Cận lâm sàng</a> là một, sửa ở đâu cũng thấy ở cả hai nơi.')}
+   ${INFO('Quản trị cũng nhập được kết quả từ <a href="#/bat-dau/trang-chu">Trang chủ</a>: khung Cận lâm sàng chờ kết quả › nút Nhập KQ, mở cùng popup này.')}`},
   {id:'chan-doan', title:'Chẩn đoán, lời dặn, hẹn tái khám', sub:'Tab Chẩn đoán', body:`
    ${PATH('Khám bệnh','Khám bệnh','tab Chẩn đoán')}
    <p class="lead">Ghi chẩn đoán theo mã ICD-10, hướng xử trí, lời dặn và hẹn tái khám.</p>
@@ -555,6 +736,7 @@ const SECTIONS = [
     <li><b class="h">Ghi Kết luận và Ghi chú</b><p>Mô tả kết quả và Kết luận là bắt buộc. Kết luận in trong khung riêng trên phiếu.</p></li>
     <li><b class="h">Bấm Lưu kết quả</b><p>Dịch vụ chuyển sang danh sách Đã nhập và bác sĩ thấy kết quả ngay trong tab Chỉ định.</p></li>
    </ol>
+   ${INFO('Bác sĩ tự làm cận lâm sàng có thể nhập kết quả ngay trong lượt khám, không cần mở màn này: tab Chỉ định › nút <b>Nhập KQ</b>. Xem <a href="#/bac-si/nhap-kq-tai-cho">Nhập kết quả ngay tại tab Chỉ định</a>.')}
    ${INFO('Muốn mẫu kết quả đẹp và đúng chuyên môn hơn: chép mẫu từ <a href="https://mauketqua.tlgo.vn" target="_blank" rel="noopener">mauketqua.tlgo.vn</a> vào dịch vụ ở Danh mục › Danh mục dịch vụ.')}`},
   {id:'dinh-kem-anh', title:'Đính kèm ảnh kết quả', sub:'Siêu âm, nội soi, X-quang', body:`
    ${PATH('Khám bệnh','Cận lâm sàng','Hình ảnh kết quả')}
@@ -571,6 +753,7 @@ const SECTIONS = [
     <li><b class="h">Mở danh sách Đã nhập, chọn dịch vụ</b></li>
     <li><b class="h">Bấm In kết quả</b><p>Phiếu A4 gồm thông tin bệnh nhân, hình ảnh (nếu có), mô tả kết quả, khung kết luận và chữ ký người thực hiện.</p></li>
    </ol>
+   ${INFO('Bác sĩ in kết quả ngay ở màn Khám bệnh: tab Chỉ định › bấm <b>Xem kết quả</b> trên dòng › nút <b>In kết quả</b> ở góc phải khung Kết quả bên dưới. Hoặc bấm In kết quả trong popup Sửa KQ.')}
    ${WARN('Phiếu kết quả lấy mẫu in theo <b>từng dịch vụ</b>. In ra sai mẫu: vào Danh mục › Danh mục dịch vụ, sửa dịch vụ, chọn đúng mẫu ở ô <b>Mẫu in</b>.')}`}
  ]},
  {id:'thu-ngan', name:'Thu ngân', desc:'Thu tiền, in phiếu, yêu cầu xuất hóa đơn', articles:[
@@ -655,6 +838,9 @@ const SECTIONS = [
 ];
 
 const FAQ = [
+ ['Quên mật khẩu đăng nhập','<p>Gọi hotline/Zalo <a href="tel:0818003233">08.1800.3233</a> và đọc mã cơ sở KCB để được cấp lại mật khẩu. Quản trị phòng khám cũng đặt lại được mật khẩu cho nhân viên ở Danh mục › Nhân sự. Xem bài <a href="#/bat-dau/dang-nhap">Đăng nhập</a>.</p>'],
+ ['Trang chủ báo "Chưa kết nối hệ thống đơn thuốc quốc gia"','<p>Tài khoản liên thông đơn thuốc quốc gia của bác sĩ chưa được cấu hình hoặc đăng nhập không thành công, nên đơn thuốc sẽ không được gửi lên hệ thống quốc gia. Quản trị vào <b>Danh mục › Nhân sự</b>, sửa bác sĩ, kiểm tra mục Tài khoản liên thông quốc gia. Xem bài <a href="#/quan-tri/lien-thong">Liên thông</a>.</p>'],
+ ['Bấm Nhập KQ báo "Dịch vụ chưa được lưu"','<p>Chỉ định vừa thêm phải được lưu trước. Bấm <b>Lưu</b> ở tab Chỉ định rồi bấm Nhập KQ lại. Xem bài <a href="#/bac-si/nhap-kq-tai-cho">Nhập kết quả ngay tại tab Chỉ định</a>.</p>'],
  ['Bấm Hoàn thành khám báo "Triệu chứng/Chẩn đoán chưa được nhập"','<p>Hoàn thành khám bắt buộc có Triệu chứng (tab Thông tin chung) và ít nhất một chẩn đoán ICD-10 (tab Chẩn đoán). Bấm Thoát, nhập phần còn thiếu, bấm Lưu rồi hoàn thành lại. Xem bài <a href="#/bac-si/hoan-thanh">Hoàn thành khám</a>.</p>'],
  ['Bấm Hiển thị QR báo "Chưa kết nối thiết bị QRCode"','<p>Nút Hiển thị QR đẩy mã ra thiết bị hiển thị QR ở quầy. Không có thiết bị: chọn Chuyển khoản và in phiếu thanh toán, bệnh nhân quét mã QR in trên phiếu. Xem bài <a href="#/thu-ngan/thu-tien">Thu tiền</a>.</p>'],
  ['In phiếu bị mất logo hoặc mã QR','<p>Thường xảy ra khi mạng chậm: lệnh in chạy trước khi ảnh kịp tải. Đóng hộp thoại in và bấm in lại, lần thứ hai ảnh đã có sẵn. Đội kỹ thuật đang sửa để phần mềm tự chờ ảnh trước khi in.</p>'],

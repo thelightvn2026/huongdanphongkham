@@ -267,7 +267,7 @@ var CTX = [
   [/medicalappointment/i,'Lịch hẹn',['Thêm lịch hẹn','Danh sách hẹn tái khám','Đăng ký khám từ lịch hẹn']],
   [/registermedical/i,'Đăng ký khám',['Đăng ký khám và nhập sinh hiệu','Thêm bệnh nhân mới khi tiếp đón']],
   [/medicalresultservice/i,'Cận lâm sàng',['Nhập kết quả cận lâm sàng','Đính kèm ảnh siêu âm','In phiếu kết quả']],
-  [/medicaldetail/i,'Khám bệnh',['Kê đơn thuốc','Chọn mã ICD-10 chẩn đoán','Hoàn thành khám báo lỗi','Chỉ định cận lâm sàng']],
+  [/medicaldetail/i,'Khám bệnh',['Chỉ định cận lâm sàng','Nhập kết quả ngay tại tab Chỉ định','Chọn mã ICD-10 chẩn đoán','Kê đơn thuốc','Hoàn thành khám báo lỗi']],
   [/medicalpayment/i,'Thanh toán',['Thu tiền chuyển khoản QR','In lại phiếu thanh toán','Yêu cầu xuất hóa đơn','Hiển thị QR báo chưa kết nối thiết bị']],
   [/reportpaymentdetail/i,'Thu ngân',['Thu tiền','Danh sách phát sinh dịch vụ','Xuất hóa đơn điện tử']],
   [/reportmedicalrecord|revenuereport/i,'Báo cáo',['Báo cáo sổ khám bệnh','Báo cáo doanh thu xuất Excel']],
@@ -276,7 +276,8 @@ var CTX = [
   [/product/i,'Danh mục sản phẩm',['Thêm thuốc từ thư viện','Nhập thuốc bằng Excel','Thêm thuốc thủ công']],
   [/service/i,'Danh mục dịch vụ',['Thêm dịch vụ siêu âm','Mẫu mô tả kết quả','Chọn mẫu in cho dịch vụ']],
   [/department/i,'Phòng ban',['Thêm phòng ban']],
-  [/user/i,'Nhân sự',['Thêm bác sĩ và phân quyền','Tài khoản liên thông đơn thuốc quốc gia']]
+  [/user/i,'Nhân sự',['Thêm bác sĩ và phân quyền','Tài khoản liên thông đơn thuốc quốc gia']],
+  [/^#\/?(\?.*)?$/,'Trang chủ',['Trang chủ có những gì','Bắt đầu khám bệnh nhân tiếp theo','Chưa kết nối hệ thống đơn thuốc quốc gia']]
 ];
 
 function ctxChips(){
